@@ -1,11 +1,10 @@
 #include <iostream>
 #include <vector>
 #include <string>
-#include <sqlite3.h> // SQLite kutubxonasi
+#include <sqlite3.h>
 
 using namespace std;
-
-// Stomatolog classi
+
 class Dentist {
 public:
     int id;
@@ -80,8 +79,7 @@ public:
     }
 };
 
-int main() {
-    // Alohida oyna effektini berish (Windows uchun)
+int main() {
     #ifdef _WIN32
         system("start cmd /c \"echo KLINIKA TIZIMI ISHGA TUSHDI && pause\"");
     #endif
